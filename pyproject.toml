@@ -1,0 +1,13 @@
+[project]
+name = "nutriciolog-bot"
+version = "0.1.0"
+description = "Add your description here"
+requires-python = ">=3.13"
+dependencies = [
+    "aiogram>=3.25.0",
+    "gigachat>=0.2.0",
+    "python-dotenv>=1.2.1",
+    "pydantic==2.12.5",
+    "pylint==3.2.5",
+    "black==24.8.0"
+]

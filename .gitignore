@@ -1,0 +1,159 @@
+### Python ###
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+venv/
+env/
+.venv/
+.env/
+.python-version
+
+# pyenv
+.pyenv/
+
+# Virtualenv
+ENV/
+
+# IDE and editors
+.idea/
+.vscode/
+*.swp
+*.swo
+*.sublime-project
+*.sublime-workspace
+*.komodoproject
+
+# PyCharm
+# https://www.jetbrains.com/help/pycharm/managing-projects-under-version-control.html
+# If you use PyCharm, keep the next line to ignore local settings:
+/.idea/workspace.xml
+/.idea/tasks.xml
+/.idea/usage.statistics.xml
+/.idea/dictionaries
+/.idea/shelf
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# IPython
+profile_default/
+ipython_config.py
+
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Pyre
+.pyre/
+
+# pytype
+.pytype/
+
+# pytest
+.pytest_cache/
+htmlcov/
+.coverage
+coverage.xml
+*.cover
+.hypothesis/
+
+# tox
+.tox/
+
+# Live reload and Django dev server
+server.log
+npm-debug.log*
+yarn-error.log*
+yarn-debug.log*
+
+# Editor directories and files
+.history
+.DS_Store*
+Thumbs.db
+
+### Logs and databases ###
+*.log
+*.sqlite3
+*.db
+local_debug_output.json
+
+# Локальная БД SQLite
+nutrition_plans.db
+
+# Логи бота
+bot.log
+logs/
+
+### Environment variables ###
+# Не коммитим переменные окружения!
+.env
+.env.local
+.env.development
+.env.production
+.env.staging
+
+# Local environment overrides
+*.local.env
+
+### Build and packaging ###
+# pypa/setuptools
+*.egg-info/
+MANIFEST
+
+# pyinstaller
+*.spec
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+
+# Docs
+docs/_build/
+*.ttf
+*.woff
+*.woff2
+
+# OS-generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs_vista.db
+Thumbs.db
